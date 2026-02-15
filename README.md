@@ -1,10 +1,14 @@
 # vim-lsp-install
-Minimal installer for vim-lsp and asyncomplete.vim
+Minimal installer for `vim-bookmarks`, `vim-lsp` and `asyncomplete.vim`.
 
-It natively supports only Python but other servers can be installed with `:LspInstallServer`.
+All keybinds are defaults.
+
+LSP Servers can be installed with `:LspInstallServer`.
 
 ## Usage
 
+- `mm` Add/remove bookmark.
+- `mn` Next bookmark.
 - `Tab` Next in autocompletion list.
 - `S-Tab` Previous in autocompletion list.
 - `gd` Go to definition.
